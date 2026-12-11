@@ -1,0 +1,17 @@
+# Segredos e ambiente local
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Ferramentas/IDE
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
